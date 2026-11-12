@@ -36,7 +36,11 @@ def fetch_questions_page(page, api_key):
     }
     if api_key:
         params["key"] = api_key
-    url = f"{QUESTIONS_URL}?{urlencode(params)}"
+    return fetch_json(QUESTIONS_URL, params)
+
+
+def fetch_json(endpoint, params):
+    url = f"{endpoint}?{urlencode(params)}"
     with urlopen(url, timeout=30) as response:
         body = response.read()
         if response.headers.get("Content-Encoding") == "gzip":
