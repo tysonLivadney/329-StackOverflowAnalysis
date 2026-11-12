@@ -3,4 +3,6 @@
 __pycache__/
 *.py[cod]
 data/raw/*
-!data/raw/.gitkeep
+.gitkeep
+
+/data/processed/questions_and_answers.csv
