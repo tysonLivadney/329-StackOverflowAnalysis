@@ -9,7 +9,7 @@ python src/collect_questions.py --limit 500
 ```
 
 Use --all to collect all from a given date range.
-More than 25 pages requires an api key. The response will still save the first 25 pages if no key is present.
+More than 25 pages requires an api key. The response will still save the first 25 pages (100 questions each) if no key is present.
 
 Results are saved to `data/raw/questions_sample.json`.
 

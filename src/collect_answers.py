@@ -11,7 +11,7 @@ from collect_questions import ANONYMOUS_PAGE_LIMIT, PAGE_SIZE, SAMPLE_PATH, fetc
 
 ANSWERS_URL = "https://api.stackexchange.com/2.3/questions/{ids}/answers"
 ANSWERS_PATH = SAMPLE_PATH.with_name("answers_sample.json")
-QUESTION_BATCH_SIZE = 200
+QUESTION_BATCH_SIZE = 100
 
 
 def fetch_answers(question_ids, api_key=None):
