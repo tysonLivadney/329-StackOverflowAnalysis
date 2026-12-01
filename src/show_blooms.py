@@ -70,7 +70,7 @@ def main():
     ax.bar_label(bars, padding=4)
     ax.invert_yaxis()
     ax.set_xlabel("Number of unique questions")
-    ax.set_title("Preliminary Bloom classifications | keyword-based suggestions")
+    ax.set_title("Questions by Bloom level (preliminary)")
     ax.margins(x=0.15)
     figure.savefig(OUTPUT_DIR / "blooms_distribution.png", dpi=180)
     plt.close(figure)
@@ -83,7 +83,7 @@ def main():
     positions = nx.circular_layout(users)
     sizes = [200 + 25 * (graph.nodes[user]["questions_asked"] +
                         graph.nodes[user]["answers_written"]) for user in users]
-    panels = [("All included interactions", visible, "#557799")]
+    panels = [("All questions", visible, "#557799")]
     for level, color in zip(CATEGORIES, COLORS):
         level_graph = nx.DiGraph()
         level_graph.add_nodes_from(users)
@@ -105,7 +105,7 @@ def main():
         ax.margins(0.2)
         ax.set_axis_off()
     figure.suptitle(
-        "Preliminary Bloom networks | same top 10 askers and top 10 answerers in every panel\n"
+        "Top askers and answerers by Bloom level (preliminary)\n"
         "Arrows: answerer to asker | size: total activity | width: distinct questions answered",
         fontsize=14,
     )

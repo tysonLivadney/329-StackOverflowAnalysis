@@ -1,18 +1,43 @@
 # 329-StackOverflowAnalysis
 
-A project exploring how users ask and answer Python questions on Stack Overflow.
+Analyze how users ask and answer Python questions on Stack Overflow, using a directed network and preliminary Bloom's taxonomy labels.
 
-To collect up to 500 questions, run:
+## Setup
+
+Create and activate a virtual environment, then install the dependencies:
 
 ```powershell
-python src/collect_questions.py --limit 500
+python -m venv .venv
+.\.venv\Scripts\Activate.ps1
+python -m pip install -r requirements.txt
 ```
 
-Use --all to collect all from a given date range.
-More than 25 pages requires an api key. The response will still save the first 25 pages (100 questions each) if no key is present.
+## Collect data
 
-Results are saved to `data/raw/questions_sample.json`.
+```powershell
+python src/collect_questions.py --limit 2500
+python src/collect_answers.py
+python src/convert_to_csv.py
+```
 
-To collect answers for the saved questions, run `python src/collect_answers.py`. Results are saved to `data/raw/answers_sample.json`.
+Set the date range in `collect_questions.py`. Without an API key, collection stops after 25 pages. Raw data goes in `data/raw/` and the combined CSV goes in `data/processed/`.
 
-Run `python src/convert_to_csv.py` to join the saved questions and answers in `data/processed/questions_and_answers.csv`.
+## Analyze and plot
+
+```powershell
+python src/calculate_metrics.py
+python src/show_top_degree.py
+python src/classify_blooms.py
+python src/show_blooms.py
+python src/presentation_figures.py
+```
+
+Metrics and saved figures go in `outputs/`. Bloom labels are keyword-based suggestions. The classifier preserves existing label files by refusing to overwrite them.
+
+Optional manual evaluation:
+
+```powershell
+python src/evaluate_blooms.py
+python src/review_blooms.py
+python src/evaluate_blooms.py
+```
