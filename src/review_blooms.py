@@ -1,48 +1,35 @@
-"""Label a fixed evaluation sample without seeing the classifier's predictions."""
-
+"""Manually check questions from the final sample without seeing predictions."""
 import csv
-import os
 import textwrap
 from pathlib import Path
 
 from classify_blooms import VERBS
+from score_blooms import read_csv, write_csv
 
-
-REVIEW_PATH = Path(__file__).resolve().parents[1] / "data/processed/blooms_evaluation.csv"
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / "data/processed"
+REVIEW_PATH = DATA / "blooms_human_review.csv"
 LEVELS = list(VERBS)
 
 
-def save_reviews(rows, columns):
-    temporary = REVIEW_PATH.with_suffix(".tmp")
-    with temporary.open("w", encoding="utf-8", newline="") as file:
-        writer = csv.DictWriter(file, fieldnames=columns)
-        writer.writeheader()
-        writer.writerows(rows)
-    os.replace(temporary, REVIEW_PATH)
-
-
 def main():
-    if not REVIEW_PATH.exists():
-        raise SystemExit("Run python src/evaluate_blooms.py first to create the sample.")
-    with REVIEW_PATH.open(encoding="utf-8", newline="") as file:
-        reader = csv.DictReader(file)
-        columns = reader.fieldnames
-        rows = list(reader)
-    pending = [row for row in rows if not row["reviewed_level"].strip()]
+    questions = {row["question_id"]: row for row in read_csv(DATA / "blooms_questions.csv")}
+    sample = read_csv(DATA / "blooms_sample100_reference.csv")
+    saved = read_csv(REVIEW_PATH) if REVIEW_PATH.exists() else []
+    reviews = {row["question_id"]: row["reviewed_level"] for row in saved}
+    pending = [row["question_id"] for row in sample if row["question_id"] not in reviews]
     print(f"{len(pending)} questions left. Choose 1-6, s to skip, or q to quit.")
-    print("Predictions are hidden so you can judge each question independently.")
     try:
-        for number, row in enumerate(pending, start=1):
-            print("\n" + "-" * 75)
-            print(f"Question {number}/{len(pending)} | ID {row['question_id']}")
-            print(row["question_title"])
-            print()
-            print(textwrap.fill(row["question_prose"], width=90))
-            print(f"\nFull question (including code): {row['question_url']}")
-            for index, level in enumerate(LEVELS, start=1):
+        for number, question_id in enumerate(pending, 1):
+            question = questions[question_id]
+            print(f"\nQuestion {number}/{len(pending)} | ID {question_id}")
+            print(question["question_title"])
+            print(textwrap.fill(question["question_prose"], width=90))
+            print(f"https://stackoverflow.com/questions/{question_id}")
+            for index, level in enumerate(LEVELS, 1):
                 print(f"{index}. {level}")
             while True:
-                choice = input("\nLevel [1-6/s/q]: ").strip().lower()
+                choice = input("Level [1-6/s/q]: ").strip().lower()
                 if choice == "q":
                     return
                 if choice == "s":
@@ -50,9 +37,12 @@ def main():
                 if choice not in {"1", "2", "3", "4", "5", "6"}:
                     print("Enter 1-6, s, or q.")
                     continue
-                row["reviewed_level"] = LEVELS[int(choice) - 1]
-                save_reviews(rows, columns)
-                print(f"Saved: {row['reviewed_level']}")
+                reviews[question_id] = LEVELS[int(choice) - 1]
+                rows = [{"question_id": key, "reviewed_level": value} for key, value in reviews.items()]
+                temporary = REVIEW_PATH.with_suffix(".tmp")
+                write_csv(temporary, rows)
+                temporary.replace(REVIEW_PATH)
+                print(f"Saved: {reviews[question_id]}")
                 break
     except (KeyboardInterrupt, EOFError):
         print("\nStopped. Earlier decisions are saved.")

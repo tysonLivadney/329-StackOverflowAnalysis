@@ -5,7 +5,11 @@ from pathlib import Path
 import networkx as nx
 
 
-CSV_PATH = Path(__file__).resolve().parents[1] / "data" / "processed" / "questions_and_answers.csv"
+ROOT = Path(__file__).resolve().parents[1]
+CSV_PATH = ROOT / "data/processed/questions_and_answers.csv"
+# A fresh checkout can run the saved analysis without collecting data again.
+if not CSV_PATH.exists():
+    CSV_PATH = ROOT / "tests/data/network_snapshot.csv"
 
 
 def build_network(csv_path):

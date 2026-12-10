@@ -1,0 +1,101 @@
+sample_position,question_id,question_title,reference_level,alternative_level,review_confidence,rationale,input_scope
+1,65516136,How to query DB Browser for SQLite with user input in a Python program?,Applying,Analyzing,medium,Use user input as a database query parameter and join the results.,title_and_full_saved_prose
+2,65488494,Order_By custom date in peewee for SQLite,Applying,Evaluating,high,Sort existing date strings by a specified chronological order.,title_and_full_saved_prose
+3,65485259,SSH to jump server that uses Authorization Code as second step verification,Applying,Analyzing,medium,Add the known second authentication step to an SSH workflow.,title_and_full_saved_prose
+4,65500265,Split string with unexpected behaviour?,Understanding,Analyzing,medium,Explain why splitting the CSV line produces the observed values.,title_and_full_saved_prose
+5,65500449,How do you watch a callable object's arguments and return values?,Applying,,high,Instrument an existing callable while preserving its original execution.,title_and_full_saved_prose
+6,65509597,Game slows down after adding bit of code (pygame),Analyzing,Evaluating,medium,Identify why adding a function changes the game's execution speed.,title_and_full_saved_prose
+7,65510254,Restructuring JSON data with python,Applying,Analyzing,high,Restructure nested JSON into an explicitly specified output layout.,title_and_full_saved_prose
+8,65486727,Know within function if it was called synchronously or asynchronously,Applying,Evaluating,medium,Implement synchronous or asynchronous call detection without a dependency.,title_and_full_saved_prose
+9,65494342,count elements of nested lists of a list python,Applying,,high,Count the elements in each nested token list.,title_and_full_saved_prose
+10,65512106,sympy TypeError: cannot determine truth value of Relational,Analyzing,Evaluating,medium,Trace unresolved symbolic parameters and the resulting relational error.,title_and_full_saved_prose
+11,65525823,I can't install the nmap module on python,Applying,Analyzing,low,Get the nmap module installed or imported; screenshots are unavailable.,title_and_full_saved_prose
+12,65493888,Add together numbers from Comboboxes tkinter python,Applying,Understanding,high,Convert combobox strings to numbers and display their sum.,title_and_full_saved_prose
+13,65516131,Item replacing in lists not working right,Applying,Analyzing,medium,Implement the specified zero border around a matrix.,title_and_full_saved_prose
+14,65494562,How to drop a fixed number of labelled rows in Pandas?,Applying,,high,Drop a fixed number of rows having a specified label.,title_and_full_saved_prose
+15,65504461,How to find since how many days the value of a column is True?,Applying,,high,Compute consecutive True durations within each ticker group.,title_and_full_saved_prose
+16,65488002,Python script to open a file or program,Applying,,high,Open a file or program from a Python script.,title_and_full_saved_prose
+17,65517144,Python multi-threading method,Evaluating,Applying,medium,Assess thread-based alternatives for efficient concurrent API requests.,title_and_full_saved_prose
+18,65505742,Kivy run sound interface along with GUI,Applying,Analyzing,high,Run a speech interface concurrently with an existing GUI.,title_and_full_saved_prose
+19,65488067,Pandas + BeautifulSoup - How to add data to new column but same row under for loop,Applying,,high,Store each profile's companies across columns in one dataframe row.,title_and_full_saved_prose
+20,65483152,How to upload file to flask application with python requests,Applying,,high,Translate a file-upload command into a requests operation.,title_and_full_saved_prose
+21,65501307,"numpy - why Z[(0,2)] can be view for some cases and be copy in the others?",Analyzing,Understanding,high,Compare indexing cases through buffer and stride relationships.,title_and_full_saved_prose
+22,65498381,How to draw an overlay that matches the shape of an image with a transparent background using OpenCV?,Applying,,high,Apply a colored overlay through an image transparency mask.,title_and_full_saved_prose
+23,65505730,Pandas dataset differences member-wise,Applying,Understanding,medium,Perform the specified elementwise subtraction of matching dataframes.,title_and_full_saved_prose
+24,65500428,How do I get all possible combinations of a partially encoded string where characters remain in same order?,Applying,,high,Enumerate encoding choices while preserving character order.,title_and_full_saved_prose
+25,65480864,Dosen't work hover over element and click (python selenium),Applying,Analyzing,medium,Sequence Selenium hover and click operations for a specified interaction.,title_and_full_saved_prose
+26,65505267,how to fix my Caesar Cipher function and how the % loop over within the length?,Understanding,Applying,medium,Explain modular wraparound underlying the requested cipher correction.,title_and_full_saved_prose
+27,65498066,Reading Domain User's Emails Using GSuite API,Applying,,high,Use the Gmail API with an administrator-authorized access workflow.,title_and_full_saved_prose
+28,65500487,How to get VSCode's terminal to recognize python,Applying,Analyzing,high,Configure the VSCode terminal to find the Python environment.,title_and_full_saved_prose
+29,65491227,Turning a Python generator into a C function,Applying,Understanding,medium,Implement generator-like iteration in a specified C translation.,title_and_full_saved_prose
+30,65487952,How to save candlestick chart in matplotlib finance,Applying,,high,Save an existing matplotlib finance chart to an image file.,title_and_full_saved_prose
+31,65493962,Python - Is there a way I can dynamically play with data in Excel file using Openpyxl,Applying,Analyzing,high,Apply threshold-based formatting while handling empty Excel cells.,title_and_full_saved_prose
+32,65489880,python mongodb update_one preserve other values,Applying,,high,Update one MongoDB field while retaining the other fields.,title_and_full_saved_prose
+33,65500635,Python unsupported operand int and tuple - trying to create list from Excel range,Applying,Analyzing,medium,Extract numeric Excel cell values into a summable list.,title_and_full_saved_prose
+34,65516535,How to add rows for a timeseries dataframe?,Evaluating,Applying,high,Improve a working missing-month fill procedure against efficiency criteria.,title_and_full_saved_prose
+35,65515527,Unbound Local Error within multiple Functions,Analyzing,Understanding,medium,Identify how assignments in separate functions interact with variable scope.,title_and_full_saved_prose
+36,65506561,getting correct result from complicated XML,Applying,,high,Extract the specified user-item-balance relationships from XML.,title_and_full_saved_prose
+37,65512559,Extract specific JSON keys and convert to CSV in Python,Applying,,high,Select specified nested JSON fields before exporting CSV.,title_and_full_saved_prose
+38,65507977,Transparent background looking weird after Dithering - Pillow,Applying,Analyzing,medium,Preserve alpha transparency during a known dithering operation.,title_and_full_saved_prose
+39,65515851,Deadlock in model.predict_generator() with use_multiprocessing=True,Analyzing,Evaluating,high,Investigate how worker settings produce a prediction-generator deadlock.,title_and_full_saved_prose
+40,65494158,How to run datawig on GPU?,Applying,Analyzing,medium,Configure a supported GPU execution path for datawig.,title_and_full_saved_prose
+41,65509685,Is it possible to have users not pip install modules and instead include the modules used in a different folder and then import that?,Applying,,high,Bundle and import a Python dependency from a local folder.,title_and_full_saved_prose
+42,65503879,to print maximum and minimum sum of 4 out of 5 integers inputted using random,Applying,Analyzing,medium,Implement the specified four-number sum task with the required random approach.,title_and_full_saved_prose
+43,65483305,Python parser not working with proxy what should I do?,Analyzing,Applying,medium,Identify why adding a proxy changes a working parser's behavior.,title_and_full_saved_prose
+44,65520316,"For a REST API, can I use authentication mechanism provided by flask-login or do I explicitly have to use token based authentication like JWT?",Evaluating,,high,Assess session and token authentication against security requirements.,title_and_full_saved_prose
+45,65500986,How to update the Google Cloud scheduler with Python api,Applying,Analyzing,high,Use the correct API message class for a scheduler update.,title_and_full_saved_prose
+46,65515963,Using bar graph to present a data from csv file,Applying,,high,Count category frequencies and plot them as bars.,title_and_full_saved_prose
+47,65496303,Python pandas pd.read_sql with parameter from dropdown text value,Applying,Analyzing,high,Pass a dropdown string correctly into a parameterized SQL query.,title_and_full_saved_prose
+48,65496332,"What is the difference between a ""normal"" k-fold cross-validation using shuffle=True and a repeated k-fold cross-validation?",Analyzing,Understanding,high,Distinguish shuffled and repeated cross-validation procedures.,title_and_full_saved_prose
+49,65516014,Python Pandas: Create a nested function to create new cols in final output,Applying,,high,Create specified conditional dataframe columns using functions.,title_and_full_saved_prose
+50,65504250,"Why does my code return random letter tokens, instead of word tokens?",Analyzing,Applying,medium,Trace why function processing changes word tokens into characters or loops.,title_and_full_saved_prose
+51,65498990,I'm having problems recognizing a captcha,Applying,Evaluating,medium,Apply image preprocessing to make specified captcha examples readable by OCR.,title_and_full_saved_prose
+52,65484449,Remove punctuations from the end of a string (and not from the middle),Applying,,high,Remove punctuation only at a string's trailing boundary.,title_and_full_saved_prose
+53,65499705,Where is draw_graphviz?,Remembering,Applying,medium,Locate the available graph drawing function or its replacement.,title_and_full_saved_prose
+54,65505658,GeneratorsNeeded error in sympy extracting coefficients of polynomial,Applying,,high,Extract polynomial coefficients using the appropriate symbolic API inputs.,title_and_full_saved_prose
+55,65493811,"ValueError: Error when checking input: expected conv2d_1_input to have 4 dimensions, but got array with shape (117, 1, 32, 32, 3)",Analyzing,Applying,medium,Identify how the training array acquired an extra dimension.,title_and_full_saved_prose
+56,65477942,How to get rid of periods when splitting string into a list of words using Python?,Applying,,high,Remove periods while preserving specified other punctuation.,title_and_full_saved_prose
+57,65494890,How can I move the ball instead of leaving a trail all over the screen in pygame?,Understanding,Applying,medium,Explain why repeated drawing stretches or trails the moving ball.,title_and_full_saved_prose
+58,65523938,merging strings from a list in python,Analyzing,Understanding,medium,Trace why the custom merging function leaves its input unchanged.,title_and_full_saved_prose
+59,65514666,TypeError: unsupported operand type(s) for &: 'list' and 'QueryInstance',Analyzing,Applying,medium,Identify the type interaction causing the TinyDB query conjunction to fail.,title_and_full_saved_prose
+60,65501766,Python error unhashable type: 'list' with pandas iloc,Applying,Analyzing,medium,Use pandas indexing correctly in a specified temperature threshold check.,title_and_full_saved_prose
+61,65509260,What is the different between opencv-python library and cv2 library?,Understanding,Applying,medium,Explain the relation between the OpenCV package and its cv2 module.,title_and_full_saved_prose
+62,65504481,Count the number of males and females in a csv file,Applying,,high,Count male and female values from a CSV file.,title_and_full_saved_prose
+63,65510022,Python matplotlib black and white grid with squares,Applying,,high,Draw a specified black and white checkerboard grid.,title_and_full_saved_prose
+64,65492537,Pandas calculate percent growth over rows,Applying,,high,Calculate grouped year-to-year percentage growth in pandas.,title_and_full_saved_prose
+65,65513619,Python_Converting datetime difference into days difference,Applying,,high,Calculate successive time differences and express them as days.,title_and_full_saved_prose
+66,65489048,"Twitter Scraper, not showing result",Analyzing,Applying,medium,Locate why a scraping pipeline produces no displayed result.,title_and_full_saved_prose
+67,65511501,Query data from database on sql condition in python,Applying,Understanding,medium,Unpack query results into the specified columns and data output.,title_and_full_saved_prose
+68,65523124,Use of multiprocess in a Bottle app create multiple bottle instance,Analyzing,Evaluating,high,Trace repeated web server startup caused by multiprocessing context.,title_and_full_saved_prose
+69,65490286,How to display values of each bar into the bar chart in matplotlib,Applying,,high,Annotate existing matplotlib bars with their values.,title_and_full_saved_prose
+70,65484186,Pandas: Merging dataframes on a string column,Applying,Analyzing,medium,Merge the two specified dataframes on county and year.,title_and_full_saved_prose
+71,65499666,Flask - Path Variables Converted to 'None',Analyzing,Understanding,high,Compare URL and browser cases to locate inconsistent path handling.,title_and_full_saved_prose
+72,65500904,"Web scraping using Python and Beautiful soup: error ""'page' is not defined""",Applying,Analyzing,high,Provide a fetched page variable to a BeautifulSoup parsing operation.,title_and_full_saved_prose
+73,65499608,Inserting an image as background in PySimpleGUI window,Applying,,high,Add a background image to an existing GUI window.,title_and_full_saved_prose
+74,65514939,How to determine mysql.connector cursor type?,Analyzing,Understanding,medium,Relate an import change to the database cursor implementation selected.,title_and_full_saved_prose
+75,65495648,indefinitely running subscriber using Paho MQTT,Applying,,high,Keep an MQTT subscriber's event loop receiving further messages.,title_and_full_saved_prose
+76,65497603,Twilio Code Not Working When App Deployed to Heroku,Analyzing,Applying,medium,Investigate why the notification code behaves differently after deployment.,title_and_full_saved_prose
+77,65496837,How to properly manage API call limits in a Python script?,Evaluating,Applying,medium,Assess API throttling strategies against a daily billing limit.,title_and_full_saved_prose
+78,65481858,Tkinter doesnt want to update,Analyzing,Applying,low,Trace why appending a color does not update displayed GUI state.,title_and_full_saved_prose
+79,65519524,Unable to understand a part of code about Linear Regression from sentdex tutorials on machine learning,Understanding,,high,Explain the purpose of a tutorial's regression forecasting code.,title_and_full_saved_prose
+80,65479513,How to remove Python 2.7 from Mac?,Applying,,high,Configure the requested Python version in the terminal environment.,title_and_full_saved_prose
+81,65495294,Error nested condition in dataframe.where (),Applying,Understanding,medium,Express multiple conditions using the dataframe method's valid arguments.,title_and_full_saved_prose
+82,65519425,Python: turn java for loop to python,Applying,Understanding,medium,Implement the behavior of a specified Java loop in Python.,title_and_full_saved_prose
+83,65510040,How to copy a google file with Colaboratory?,Applying,,high,Copy native Google files through an appropriate Drive operation.,title_and_full_saved_prose
+84,65509407,Apache Arrow getting vectors from Java in Python with zero copy,Applying,Creating,medium,Obtain an Arrow memory descriptor for a specified cross-language workflow.,title_and_full_saved_prose
+85,65526139,Compare two csv files with python pandas and create a third file with the produced dataframe,Applying,Evaluating,medium,Implement the specified large-data left join using pandas.,title_and_full_saved_prose
+86,65522256,How to solve exception 410 in python?,Applying,Analyzing,medium,Handle a known HTTP 410 response during issue extraction.,title_and_full_saved_prose
+87,65493044,Can't download pyhash,Applying,Analyzing,medium,Install pyhash with the necessary working package environment.,title_and_full_saved_prose
+88,65494784,I want to press my button in Tkinter GUI to get iput and then get a random word from my list instead of manually typing in my input,Applying,,high,Connect a GUI button to selecting and displaying a random word.,title_and_full_saved_prose
+89,65503329,I'm getting 'module' object is not callable in Django Rest Framework,Analyzing,Applying,medium,Locate an incorrect module-versus-callable binding in the REST setup.,title_and_full_saved_prose
+90,65477694,Upload docker image to GCR through python,Applying,,high,Push an existing Docker image to the specified registry through Python.,title_and_full_saved_prose
+91,65495206,Save downloaded images with python into a local folder,Applying,,high,Download selected image URLs into a local directory.,title_and_full_saved_prose
+92,65519990,I want to add comments to a text file using Selenium with Python,Applying,,high,Extract post comments and save them in a text file.,title_and_full_saved_prose
+93,65498670,"Expected a TensorFlow computation, found intrinsic",Analyzing,Applying,low,Investigate a TensorFlow computation-type mismatch with limited saved context.,title_and_full_saved_prose
+94,65495056,Use my own jupyter notebook (with specific dependencies) with docker?,Applying,Understanding,medium,Package an existing notebook and dependencies for reproducible Docker use.,title_and_full_saved_prose
+95,65525529,why OpenCV only works with terminal and not VSCode?,Analyzing,Applying,high,Compare execution environments to explain a VSCode-only OpenCV failure.,title_and_full_saved_prose
+96,65482083,SQL Datetime WHERE clause returning wrong month,Analyzing,Applying,medium,Identify why a date filter selects the wrong month.,title_and_full_saved_prose
+97,65506274,How can I do a POST request server with python?,Applying,,high,Read POST request data with the specified HTTP handler.,title_and_full_saved_prose
+98,65512622,Calculate Harvesine and initial bearing for successive points of a panda DataFrame in python,Applying,,high,Calculate bearings for successive dataframe coordinate pairs.,title_and_full_saved_prose
+99,65497557,How to upload PDF to Google Drive using Selenium Python,Applying,,high,Automate the specified PDF upload interaction.,title_and_full_saved_prose
+100,65505820,Confused Regarding PyTorch GRU Docs,Understanding,Applying,high,"Explain the meaning of sequence, batch and feature tensor dimensions.",title_and_full_saved_prose

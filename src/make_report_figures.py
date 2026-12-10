@@ -1,6 +1,5 @@
 """Generate compact figures from saved results for the written report."""
 import csv
-import json
 from pathlib import Path
 import matplotlib
 matplotlib.use("Agg")
@@ -31,24 +30,6 @@ def main():
         ax.set_xlabel("Different users")
         ax.margins(x=0.15)
     figure.savefig(OUT / "degree_comparison.png", dpi=170)
-    plt.close(figure)
-
-    with (ROOT / "outputs/blooms_confusion_counts.csv").open(newline="") as file:
-        reader = csv.DictReader(file)
-        columns = reader.fieldnames[1:]
-        matrix_rows = list(reader)
-    matrix = [[int(row[column]) for column in columns] for row in matrix_rows]
-    figure, ax = plt.subplots(figsize=(10, 5), layout="constrained")
-    image = ax.imshow(matrix, cmap="Blues", vmin=0)
-    ax.set_xticks(range(len(columns)), columns, rotation=35, ha="right")
-    ax.set_yticks(range(len(matrix_rows)), [row["reference_level"] for row in matrix_rows])
-    ax.set_xlabel("Keyword prediction")
-    ax.set_ylabel("AI reference judgment")
-    for i, values in enumerate(matrix):
-        for j, value in enumerate(values):
-            ax.text(j, i, str(value), ha="center", va="center", color="white" if value > 5 else "black")
-    ax.set_title("Evaluation sample confusion counts (40 questions)")
-    figure.savefig(OUT / "confusion_matrix.png", dpi=170)
     plt.close(figure)
 
     with (ROOT / "outputs/blooms_counts.csv").open(newline="") as file:

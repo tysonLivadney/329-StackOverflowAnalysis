@@ -13,8 +13,9 @@ test_tie_and_unclassified (test_project.ProjectTests.test_tie_and_unclassified) 
 test_title_weight_and_classification (test_project.ProjectTests.test_title_weight_and_classification) ... ok
 test_utc_dates (test_project.ProjectTests.test_utc_dates) ... ok
 test_whole_word_and_phrase_matching (test_project.ProjectTests.test_whole_word_and_phrase_matching) ... ok
+test_sample_labels_and_reported_results (test_sample_review.SampleReviewTests.test_sample_labels_and_reported_results) ... ok
 
 ----------------------------------------------------------------------
-Ran 15 tests in 2.284s
+Ran 16 tests in 1.653s
 
 OK

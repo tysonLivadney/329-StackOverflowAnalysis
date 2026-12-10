@@ -1,0 +1,7 @@
+level,precision,recall,f1,sample_support,support
+Remembering,0.0,0.0,0.0,1,1
+Understanding,0.0,0.0,0.0,6,6
+Applying,0.6046511627906976,0.38235294117647056,0.46846846846846846,68,68
+Analyzing,0.4,0.09523809523809523,0.15384615384615385,21,21
+Evaluating,0.0,0.0,0.0,4,4
+Creating,0.0,,0.0,0,0

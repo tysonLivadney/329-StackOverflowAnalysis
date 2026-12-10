@@ -54,6 +54,19 @@ def calculate_user_metrics(graph):
     return rows
 
 
+def calculate_dataset_summary(csv_path):
+    with csv_path.open(encoding="utf-8", newline="") as file:
+        rows = list(csv.DictReader(file))
+    questions = {row["question_id"] for row in rows}
+    answers = {row["answer_id"] for row in rows if row["answer_id"]}
+    answered = {row["question_id"] for row in rows if row["answer_id"]}
+    counts = {"Questions": len(questions), "Answers": len(answers),
+              "Questions with saved answers": len(answered),
+              "Questions without saved answers": len(questions - answered),
+              "Joined CSV rows": len(rows)}
+    return [{"Dataset item": key, "Count": value} for key, value in counts.items()]
+
+
 def calculate_network_metrics(graph):
     users = graph.number_of_nodes()
     edges = graph.number_of_edges()
@@ -114,6 +127,7 @@ def main():
     if selected:
         write_csv(OUTPUT_DIR / "top_degree_metrics.csv", selected)
     write_csv(OUTPUT_DIR / "network_metrics.csv", calculate_network_metrics(graph))
+    write_csv(OUTPUT_DIR / "dataset_summary.csv", calculate_dataset_summary(CSV_PATH))
     print(f"Saved metrics to {OUTPUT_DIR}")
 
 

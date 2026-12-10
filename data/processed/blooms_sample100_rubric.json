@@ -1,0 +1,15 @@
+{
+  "purpose": "Exploratory reclassification under a different question-focused interpretation; not a preregistered validation study",
+  "rules": {
+    "Remembering": "Retrieve a factual name, location or syntax fact.",
+    "Understanding": "Explain a concept or behavior; explanation is the dominant request.",
+    "Applying": "Carry out a specified task using an established technique, including routine corrections to failed attempts.",
+    "Analyzing": "Trace causes, execution or relationships, or distinguish mechanisms; a recipe alone does not answer the dominant request.",
+    "Evaluating": "Judge alternatives or improve a working approach against criteria such as efficiency or security.",
+    "Creating": "Develop an open-ended design or original integrated solution, rather than implement a specified operation."
+  },
+  "uncertainty": "Dominant request selected, with alternative labels for mixed tasks. Subjective confidence is not calibrated.",
+  "inputs": "Every sampled title and full saved prose read; code examples omitted, identical text scope to earlier full review.",
+  "blinding": "Old labels and predictions not loaded during this review; new labels saved before comparison. Some questions may be familiar from previous work.",
+  "limitations": "One AI reviewer, not independent human ground truth; 100 sampled questions from the already reviewed2500, not a held-out test set."
+}
