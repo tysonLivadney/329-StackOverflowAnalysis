@@ -1,0 +1,7 @@
+reference_level,Remembering,Understanding,Applying,Analyzing,Evaluating,Creating,Ambiguous,Unclassified
+Remembering,0,0,0,0,0,0,0,0
+Understanding,1,0,1,0,0,0,0,0
+Applying,3,0,7,1,1,2,1,2
+Analyzing,0,0,0,0,0,0,0,1
+Evaluating,1,0,9,0,1,2,5,1
+Creating,0,0,0,0,0,1,0,0

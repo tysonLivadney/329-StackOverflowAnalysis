@@ -1,0 +1,5 @@
+show_network render smoke test passed
+show_top_degree render smoke test passed
+show_top_activity render smoke test passed
+show_blooms render smoke test passed
+show_user_roles render smoke test passed

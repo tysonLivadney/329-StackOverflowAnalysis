@@ -1,4 +1,4 @@
-"""Collect answers for the questions already saved by collect_data.py."""
+"""Collect answers for the questions already saved by collect_questions.py."""
 
 import json
 import os
@@ -57,7 +57,7 @@ def main():
         question_ids = list(dict.fromkeys(question["question_id"] for question in questions))
         answers = fetch_answers(question_ids, os.environ.get("STACK_EXCHANGE_API_KEY"))
     except FileNotFoundError:
-        raise SystemExit("Run collect_data.py first to save the questions.") from None
+        raise SystemExit("Run collect_questions.py first to save the questions.") from None
     except (RuntimeError, URLError) as error:
         raise SystemExit(f"Could not finish collecting answers: {error}") from None
 

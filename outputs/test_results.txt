@@ -1,0 +1,20 @@
+test_all_saved_classifications_reproduce (test_project.ProjectTests.test_all_saved_classifications_reproduce) ... ok
+test_answer_batches_and_pages (test_project.ProjectTests.test_answer_batches_and_pages) ... ok
+test_evaluation_abstention_and_precision (test_project.ProjectTests.test_evaluation_abstention_and_precision) ... ok
+test_graph_direction_weight_and_activity (test_project.ProjectTests.test_graph_direction_weight_and_activity) ... ok
+test_html_code_removed_and_words_separated (test_project.ProjectTests.test_html_code_removed_and_words_separated) ... ok
+test_keyed_pagination_and_backoff (test_project.ProjectTests.test_keyed_pagination_and_backoff) ... ok
+test_metric_formulas_on_known_graph (test_project.ProjectTests.test_metric_formulas_on_known_graph) ... ok
+test_ordinal_partial_credit (test_project.ProjectTests.test_ordinal_partial_credit) ... ok
+test_question_limit_and_anonymous_cap (test_project.ProjectTests.test_question_limit_and_anonymous_cap) ... ok
+test_saved_hits_satisfy_weighted_equations (test_project.ProjectTests.test_saved_hits_satisfy_weighted_equations) ... ok
+test_saved_network_against_snapshot (test_project.ProjectTests.test_saved_network_against_snapshot) ... ok
+test_tie_and_unclassified (test_project.ProjectTests.test_tie_and_unclassified) ... ok
+test_title_weight_and_classification (test_project.ProjectTests.test_title_weight_and_classification) ... ok
+test_utc_dates (test_project.ProjectTests.test_utc_dates) ... ok
+test_whole_word_and_phrase_matching (test_project.ProjectTests.test_whole_word_and_phrase_matching) ... ok
+
+----------------------------------------------------------------------
+Ran 15 tests in 2.284s
+
+OK

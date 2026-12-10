@@ -1,0 +1,41 @@
+question_id,group,prediction,reference,alternative,weight,exact_match,ordinal_credit,rationale
+65496879,unresolved,Unclassified,Applying,Evaluating,76.6,False,0.0,Use an established grouped-bar plotting technique to achieve a specified chart.
+65480348,high_margin,Applying,Applying,,57.8,True,1.0,Implement a specified persistent number-to-ID mapping using a dictionary.
+65505522,unresolved,Ambiguous,Evaluating,,76.6,False,0.0,Debug a concrete DynamoDB ResourceNotFoundException in an existing script.
+65517384,high_margin,Remembering,Applying,,57.8,False,0.0,Apply grouping and forward-fill operations to reach an explicitly given dataframe.
+65501017,low_margin,Remembering,Evaluating,Analyzing,57.8,False,0.0,Diagnose a concrete shape-mismatch ValueError and correct the failing selection.
+65488111,high_margin,Applying,Evaluating,,57.8,False,0.0,Assess a constant-memory option and alternatives against a memory constraint.
+65500576,high_margin,Applying,Evaluating,,57.8,False,0.0,Optimize an already-working string-splitting algorithm for speed.
+65516129,unresolved,Ambiguous,Applying,Evaluating,76.6,False,0.0,Carry out a package-manager upgrade and interpret its prescribed command.
+65522802,unresolved,Ambiguous,Evaluating,,76.6,False,0.0,Debug collection deletion that works in a shell but fails in the application.
+65521915,low_margin,Creating,Applying,Evaluating,57.8,False,0.0,Implement one-time success messages in a Django view.
+65487172,unresolved,Ambiguous,Evaluating,,76.6,False,0.0,Investigate and correct an aborted Redshift COPY operation.
+65492509,low_margin,Applying,Applying,Evaluating,57.8,True,1.0,Compute pairwise distances and an adjacency matrix using established operations.
+65484831,low_margin,Applying,Applying,,57.8,True,1.0,Add a generated document ID to a specified Firestore field during import.
+65518038,high_margin,Remembering,Understanding,Evaluating,57.8,False,0.5,Explain when a property setter executes during initialization versus assignment.
+65477448,high_margin,Remembering,Applying,,57.8,False,0.0,Use string matching to locate specified patterns in a dataframe.
+65507279,unresolved,Unclassified,Applying,Evaluating,76.6,False,0.0,Apply archive editing and permission operations to meet a stated output.
+65507977,high_margin,Creating,Evaluating,,57.8,False,0.5,Debug transparency artifacts introduced by an image-processing pipeline.
+65505576,unresolved,Unclassified,Analyzing,Evaluating,76.6,False,0.0,Compare the mechanisms of Ruby Ractors and Python multiprocessing.
+65492566,unresolved,Ambiguous,Evaluating,,76.6,False,0.0,Optimize a working nested-loop tensor lookup for execution speed.
+65523193,low_margin,Applying,Applying,Creating,57.8,True,1.0,Implement serialization to an already specified binary format.
+65482595,low_margin,Creating,Creating,Evaluating,57.8,True,1.0,Design file-upload architecture for an application with open technology choices.
+65509524,low_margin,Creating,Applying,,57.8,False,0.0,Use Sympy to express and plot known probability distributions.
+65500230,unresolved,Ambiguous,Evaluating,,76.6,False,0.0,Find a workaround for an unsupported SQL function causing an export failure.
+65520631,low_margin,Applying,Evaluating,Understanding,57.8,False,0.0,Debug differing environment-variable behavior in Alembic and the application.
+65516570,high_margin,Applying,Evaluating,,57.8,False,0.0,Resolve a concrete package installation and wheel-metadata failure.
+65481947,low_margin,Applying,Evaluating,,57.8,False,0.0,Diagnose missing query results caused by batching and fetch behavior.
+65486425,high_margin,Applying,Applying,Creating,57.8,True,1.0,Express a specified mathematical constraint using an existing optimization library.
+65508291,low_margin,Applying,Applying,Creating,57.8,True,1.0,Implement an existing SQL aggregate operation through Django ORM.
+65487429,high_margin,Applying,Evaluating,,57.8,False,0.0,Debug a concrete unsupported-operand TypeError.
+65509322,low_margin,Applying,Understanding,Evaluating,57.8,False,0.5,Explain what HTML BeautifulSoup receives versus the browser inspection view.
+65514618,high_margin,Evaluating,Applying,,57.8,False,0.0,Perform a specified date and maturity lookup between two dataframes.
+65511649,high_margin,Creating,Evaluating,,57.8,False,0.5,Debug a Spark parser error caused by how a table identifier is supplied.
+65477962,unresolved,Unclassified,Evaluating,,76.6,False,0.0,Debug a module import that fails only in a scheduled PythonAnywhere task.
+65509135,high_margin,Remembering,Applying,,57.8,False,0.0,Use dataframe indexing to select a specified combination of columns.
+65507740,low_margin,Applying,Applying,Evaluating,57.8,True,1.0,Implement a defined frequency-based filter retaining only unique lines.
+65496766,low_margin,Analyzing,Applying,Evaluating,57.8,False,0.5,Apply dictionary traversal and JSON access in PowerShell.
+65505707,high_margin,Applying,Evaluating,,57.8,False,0.0,Debug an existing REST serializer and model relation that prevents registration.
+65508080,low_margin,Applying,Evaluating,Analyzing,57.8,False,0.0,Debug an HTTP authentication signature mismatch using request and response evidence.
+65522954,low_margin,Applying,Evaluating,Applying,57.8,False,0.0,Assess whether generators can improve a specified dataframe masking operation.
+65477298,high_margin,Evaluating,Evaluating,,57.8,True,1.0,Debug a Selenium click that fails despite attempted selectors.

@@ -1,0 +1,16 @@
+{
+  "question_count": 2500,
+  "answer_count": 3229,
+  "unique_answered_questions": 2128,
+  "unmatched_answers": 0,
+  "question_earliest_utc": "2020-12-28T12:01:20+00:00",
+  "question_latest_utc": "2020-12-31T23:59:30+00:00",
+  "answer_earliest_utc": "2020-12-28T12:08:30+00:00",
+  "answer_latest_utc": "2026-06-20T09:34:06+00:00",
+  "csv_rows": 3601,
+  "unanswered_question_rows": 372,
+  "raw_file_sha256": {
+    "answers_sample.json": "e1e210a52ff845d3826fd448145691feed349a9932cd81e432235f72fe932bb8",
+    "questions_sample.json": "5f8a4a589c77c2bee67e315ea5b233ad136ec82b186d5765bb91ed204b02ffdf"
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "accuracy": 0.20807999999999996,
+  "macro_precision_supported_classes": 0.2223529411764706,
+  "macro_recall_supported_classes": 0.28742840929592306,
+  "macro_f1_supported_classes": 0.16415007978657875,
+  "weighted_precision": 0.41795341176470585,
+  "weighted_recall": 0.20807999999999996,
+  "weighted_f1": 0.21627243507134852,
+  "estimated_population": 2500.0,
+  "conditional_classified_metrics": {
+    "accuracy": 0.29999999999999993,
+    "macro_precision_supported_classes": 0.27794117647058825,
+    "macro_recall_supported_classes": 0.3942307692307692,
+    "macro_f1_supported_classes": 0.2295698924731183,
+    "weighted_precision": 0.41549019607843135,
+    "weighted_recall": 0.29999999999999993,
+    "weighted_f1": 0.2796415770609319,
+    "estimated_population": 1734.0
+  },
+  "coverage": 0.6936,
+  "sample_questions": 40,
+  "sample_classified_questions": 30,
+  "sample_exact_matches": 9,
+  "sample_accuracy_all_40": 0.225,
+  "sample_accuracy_classified_30": 0.3,
+  "sample_ordinal_score_all_40": 0.2875,
+  "sample_ordinal_score_classified_30": 0.38333333333333336,
+  "population_weighted_ordinal_score": 0.26587999999999995,
+  "classified_weighted_ordinal_score": 0.3833333333333333,
+  "ordinal_rule": "Exploratory post-review sensitivity: exact=1, adjacent Bloom level=0.5, more distant or abstention=0. Not standard accuracy.",
+  "alternative_label_sensitivity": 0.2312,
+  "reference_source": "AI-assisted contextual judgments, not independent expert ground truth",
+  "weighting": "stratum population / sampled questions in stratum",
+  "undefined_metrics": "null in class CSVs; zero contribution in aggregate precision/F1",
+  "groups": [
+    {
+      "group": "unresolved",
+      "population": 766,
+      "sample": 10,
+      "exact_matches": 0
+    },
+    {
+      "group": "high_margin",
+      "population": 867,
+      "sample": 15,
+      "exact_matches": 3
+    },
+    {
+      "group": "low_margin",
+      "population": 867,
+      "sample": 15,
+      "exact_matches": 6
+    }
+  ]
+}
