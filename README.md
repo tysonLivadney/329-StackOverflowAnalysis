@@ -34,6 +34,8 @@ python src/show_top_degree.py
 python src/show_blooms.py
 ```
 
+The full Bloom comparison is included in Appendix C of the PDF and [saved here](report/figures/blooms_networks.png). Regenerate it with `show_blooms.py` (saved as `outputs/blooms_networks.png`).
+
 `show_top_activity.py` and `show_user_roles.py` provide the activity and role views used during development.
 
 ## Collect new data
@@ -64,7 +66,7 @@ Run `python src/score_sample_review.py` to reproduce the evaluation numbers. `py
 python -m unittest discover -s tests -v
 ```
 
-All 16 tests pass. They cover collection, graph construction, centrality/HITS, text processing, saved classifications, and evaluation calculations. Tests use fixed data and mocked API responses. Evidence is saved in `outputs/test_results.txt` and `outputs/plot_smoke_results.txt`.
+All 16 tests pass. They cover collection, graph construction, centrality/HITS, text processing, saved classifications, and evaluation calculations. Tests use fixed data and mocked API responses. Fresh Python 3.14 setup and README commands also pass; details are in `outputs/fresh_environment_results.txt`. Other test evidence is saved in `outputs/test_results.txt` and `outputs/plot_smoke_results.txt`.
 
 ## Files
 

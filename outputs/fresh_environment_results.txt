@@ -1,0 +1,21 @@
+Fresh-environment verification (2026-12-13)
+Python: 3.14.2, Windows
+
+Environment 1: python -m venv, then pip install -r requirements.txt scipy
+pip show scipy: Version 1.18.1
+Pinned scipy==1.18.1 in requirements.txt.
+
+Environment 2: fresh virtual environment in a git archive of main,
+with only the updated requirements.txt copied in. No local raw data,
+combined CSV, or existing virtual environment was copied.
+Installed using python -m pip install -r requirements.txt.
+
+python -m pip check: No broken requirements found.
+python src/calculate_metrics.py: PASS (included network snapshot fallback)
+python src/show_blooms.py: PASS (both PNGs and summary CSV saved)
+python src/make_report_figures.py: PASS
+python src/make_evaluation_figures.py: PASS (100 questions, 28 exact matches)
+python -m unittest discover -s tests -v: PASS, all 16 tests, 1.746 seconds
+
+report/figures/blooms_networks.png is the unmodified output of show_blooms.py.
+The PDF adds Appendix C containing this comparison and its reproduction command.
